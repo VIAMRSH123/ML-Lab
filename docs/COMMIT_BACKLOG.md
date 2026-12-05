@@ -42,7 +42,7 @@ properly, verifies it, and commits. This repo is **submitted coursework**: every
 
 ## Queue
 
-- [ ] **B1 - Top-level README index.** Replace the one-line README with: purpose, a table of
+- [x] **B1 - Top-level README index.** Replace the one-line README with: purpose, a table of
       Lab-0..Lab-10 + Lab-exam (notebook file, topic as read from the code, dataset used, whether it
       is committed), and how to open in Colab. Topics must be read from each notebook, not guessed.
 - [ ] **B2 - `.gitignore` and `requirements.txt`.** Ignore `.ipynb_checkpoints/`, `.DS_Store`,
@@ -60,3 +60,4 @@ properly, verifies it, and commits. This repo is **submitted coursework**: every
 ## Log
 
 2026-11-09 - audit - docs: add COMMIT_BACKLOG.md audit and queue
+2026-12-05 - B1 - docs: add top-level README index of labs
