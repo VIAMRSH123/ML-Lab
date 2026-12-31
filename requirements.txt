@@ -1,0 +1,9 @@
+# Libraries imported across the notebooks in this repo (checked 2026-12-31).
+# Versions are deliberately unpinned: the notebooks were authored in Google Colab
+# and no versions were recorded.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+ipython   # only for IPython.display; already present in Jupyter / Colab

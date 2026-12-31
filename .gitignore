@@ -1,0 +1,17 @@
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local data dumps: datasets are not committed in this repo (see docs/COMMIT_BACKLOG.md).
+# Place them next to the notebook that reads them; they stay untracked.
+*.csv
