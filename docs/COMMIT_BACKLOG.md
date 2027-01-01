@@ -48,7 +48,7 @@ properly, verifies it, and commits. This repo is **submitted coursework**: every
 - [x] **B2 - `.gitignore` and `requirements.txt`.** Ignore `.ipynb_checkpoints/`, `.DS_Store`,
       `__pycache__/`, and local data dumps. Requirements list only the libraries verified above;
       check each notebook's imports again before writing it.
-- [ ] **B3 - `DATASETS.md`.** Per-dataset provenance and licence notes for the files listed in the
+- [x] **B3 - `DATASETS.md`.** Per-dataset provenance and licence notes for the files listed in the
       audit. Only state a source when it can be confirmed (e.g. sklearn's bundled iris); mark the rest
       "origin not recorded in the repo - VB to fill in". Do not fabricate sources or add data files.
 - [ ] **B4 - Per-lab READMEs (Lab-0..Lab-5).** One short README per folder: problem, dataset needed
@@ -62,3 +62,4 @@ properly, verifies it, and commits. This repo is **submitted coursework**: every
 2026-11-09 - audit - docs: add COMMIT_BACKLOG.md audit and queue
 2026-12-05 - B1 - docs: add top-level README index of labs
 2026-12-31 - B2 - chore: add .gitignore and requirements.txt
+2027-01-01 - B3 - docs: add DATASETS.md with per-dataset notes
